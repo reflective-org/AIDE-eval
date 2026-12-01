@@ -44,7 +44,8 @@ References:
 - **Domain**: AIDE-SAI covers 1.2–143 hPa (`cesm_numerical`) with open faces and no wet removal; compare in that
   band and above the tropopause only.
 - **AOD**: AIDE-SAI AOD is band-only, sulfate-only and uncalibrated (AIDE-SAI `MANIFEST.md`).
-- **Reference**: one model (WACCM6); REMAP zeroes aerosol below each model's tropopause.
+- **Reference**: one model (WACCM6); the REMAP file is non-zero below the tropopause (CESM zeroes it there
+  when it reads the file), so the comparison cuts it to 1.2–143 hPa or above the senD2-sai tropopause.
 - **Rate**: digitised from a figure (± 0.3 Tg/yr); hemispheric split taken as equal (the figure has one
   red line per member for 30°N/30°S together).
 
